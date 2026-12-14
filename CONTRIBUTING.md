@@ -1,7 +1,8 @@
 # Contributing
 
-This guide covers [pz-tools](https://github.com/Fungusfriend/pz-tools) and my Project Zomboid mods, each
-in its own repo. It lives in my `.github` repo, so GitHub links it from every repo that has no `CONTRIBUTING.md`
+This guide covers [pz-tools](https://github.com/Fungusfriend/pz-tools) and
+[my Project Zomboid mods](https://github.com/search?q=topic%3Aproject-zomboid+user%3AFungusfriend&type=Repositories),
+each in its own repo. It lives in my `.github` repo, so GitHub links it from every repo that has no `CONTRIBUTING.md`
 of its own. Each repo's README links here too.
 
 Bug reports, fixes, and translations are welcome.
@@ -18,15 +19,15 @@ Bug reports, fixes, and translations are welcome.
 - **Licenses:** the mods are GPL-3.0-or-later, pz-tools is MIT. A contribution is under the license of the repo it goes
   into.
 - **Steam Workshop:** mod releases are uploaded to the Steam Workshop. That upload grants:
-  - The Indie Stone a permanent, irrevocable, sub-licensable, royalty-free licence to use, change, copy and
+  - The Indie Stone a permanent, irrevocable, sub-licensable, royalty-free license to use, change, copy, and
     distribute the mod, and build on it, in connection with Project Zomboid
     ([Modding Policy](https://projectzomboid.com/blog/modding-policy/)),
   - Valve a license under the Steam Subscriber Agreement.
 
   By contributing to a mod, you agree that your contribution is uploaded with it on those terms.
-- **Ported game code:** some files hold code ported from the game's own code (e.g. `Text.lua` in chat-bubble-fix,
-  `Targets.lua` in player-target-selection).
-  - Those files aren't GPL; they stay The Indie Stone's, as their headers say.
+- **Ported game code:** some files hold code ported from the game's own code (for example, `Text.lua` in
+  chat-bubble-fix and `Targets.lua` in player-target-selection).
+  - Those files, marked by their headers, aren't GPL; they stay The Indie Stone's.
   - New ported code goes in one of those files or a new file headed the same way, never in a GPL file.
   - Port only what the change needs.
 - **Copyright headers:** keep the existing headers. A new `.lua` or `.ps1` file gets the same header with your own name
@@ -51,17 +52,18 @@ A pull request is merged only when every commit is signed off.
 
 ## Other people's material
 
-- **Permission first:** don't add code, art, sounds, models or text from another mod or anywhere else without its
+- **Permission first:** don't add code, art, sounds, models, or text from another mod or anywhere else without its
   author's permission. A free download isn't free to reuse.
   - Say in the pull request where it came from and link the permission.
   - It gets credited on the Workshop page.
 - **Game code:** no game code beyond the function your change needs. Never commit decompiled classes or the bytecode
   dump.
-- **Modding Policy:** content must follow The Indie Stone's Modding Policy.
+- **Modding Policy:** content must follow The Indie Stone's
+  [Modding Policy](https://projectzomboid.com/blog/modding-policy/).
 
 ## AI-generated contributions
 
-AI-generated code, tests and docs are allowed, and they must be disclosed.
+AI-generated code, tests, and docs are allowed, and they must be disclosed.
 - **In the pull request:** name the tool and model.
 - **Commit trailer:** optional, for example `Assisted-by: <tool and model>`.
 - **Review it yourself:** you're responsible for it as for your own code. Read and understand all of it, and test it.
@@ -71,12 +73,12 @@ AI-generated code, tests and docs are allowed, and they must be disclosed.
 
 ## Making the change
 
-- **Branches:** use a `feature/`, `fix/` or `docs/` prefix.
+- **Branches:** use a `feature/`, `fix/`, or `docs/` prefix.
 - **Game build:** the mods are for Build 42, in Lua 5.1 (Kahlua).
 - **Java API names:** check them against the game before using them, with pz-tools'
   [`scripts\Dump-PzBytecode.ps1`](https://github.com/Fungusfriend/pz-tools/blob/main/scripts/Dump-PzBytecode.ps1).
   They change between builds.
-- **Style:** keep lines under 120 characters, and follow the style of the file you're changing.
+- **Style:** keep lines at 120 characters or under, and follow the style of the file you're changing.
 - **Offline tests:** in repos with a `tests` folder, run `.\tests\run-tests.ps1` (the mods' tests need LuaJIT,
   pz-tools' tests only need PowerShell and git), and add tests for new logic.
 - **In-game tests:** add or update the cases in the mod's `TESTING.md`. Say in the pull request which cases you ran, and
@@ -84,7 +86,7 @@ AI-generated code, tests and docs are allowed, and they must be disclosed.
   [`docs/MP-TEST-SETUP.md`](https://github.com/Fungusfriend/pz-tools/blob/main/docs/MP-TEST-SETUP.md) and
   [`docs/MP-TWO-CLIENTS.md`](https://github.com/Fungusfriend/pz-tools/blob/main/docs/MP-TWO-CLIENTS.md) cover
   multiplayer setups.
-- **Docs and Workshop page:** if the change alters features, options or compatibility, update the README and
+- **Docs and Workshop page:** if the change alters features, options, or compatibility, update the README and
   `workshop.txt` in the same pull request (see pz-tools'
   [`docs/WORKSHOP-PAGE.md`](https://github.com/Fungusfriend/pz-tools/blob/main/docs/WORKSHOP-PAGE.md)).
 - **Translations:** go in `Contents/mods/<ModId>/42/media/lua/shared/Translate/<language>/`, with the same keys as
@@ -94,5 +96,5 @@ AI-generated code, tests and docs are allowed, and they must be disclosed.
 
 - **Scope:** one change per pull request.
 - **Description:** what it changes, why, how you tested it, and the AI disclosure if it applies.
-- **Merging:** Fungusfriend reviews and merges.
+- **Merging:** I (Fungusfriend) review and merge.
 - **Workshop:** an update goes to the Workshop only after its in-game tests pass.
