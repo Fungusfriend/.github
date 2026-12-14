@@ -1,7 +1,6 @@
 # Contributing
 
-This guide covers [pz-tools](https://github.com/Fungusfriend/pz-tools) and
-[my Project Zomboid mods](https://github.com/search?q=topic%3Aproject-zomboid+user%3AFungusfriend&type=Repositories),
+This guide covers [my Project Zomboid mods and modding tools](https://github.com/search?q=topic%3Aproject-zomboid+user%3AFungusfriend&type=Repositories),
 each in its own repo. It lives in my `.github` repo, so GitHub links it from every repo that has no `CONTRIBUTING.md`
 of its own. Each repo's README links here too.
 
