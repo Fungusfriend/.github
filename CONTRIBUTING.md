@@ -1,17 +1,10 @@
 # Contributing
 
-This guide covers [pz-tools](https://github.com/Fungusfriend/pz-tools) and Fungusfriend's Project Zomboid mods, each
-in its own repo:
-[chat-bubble-fix](https://github.com/Fungusfriend/chat-bubble-fix),
-[fungal-rp-chat](https://github.com/Fungusfriend/fungal-rp-chat),
-[item-personalization](https://github.com/Fungusfriend/item-personalization),
-[player-target-selection](https://github.com/Fungusfriend/player-target-selection),
-[reishi-balm](https://github.com/Fungusfriend/reishi-balm),
-[sip-gulp-chug](https://github.com/Fungusfriend/sip-gulp-chug), and
-[snack-dine-gorge](https://github.com/Fungusfriend/snack-dine-gorge). It lives in Fungusfriend's `.github` repo, so
-GitHub links it from every repo that has no `CONTRIBUTING.md` of its own. Each repo's README links here too.
+This guide covers [pz-tools](https://github.com/Fungusfriend/pz-tools) and my Project Zomboid mods, each
+in its own repo. It lives in my `.github` repo, so GitHub links it from every repo that has no `CONTRIBUTING.md`
+of its own. Each repo's README links here too.
 
-Bug reports, fixes and translations are welcome.
+Bug reports, fixes, and translations are welcome.
 
 ## Before you start
 
@@ -24,15 +17,15 @@ Bug reports, fixes and translations are welcome.
 
 - **Licenses:** the mods are GPL-3.0-or-later, pz-tools is MIT. A contribution is under the license of the repo it goes
   into.
-- **Steam Workshop:** the mods are uploaded to the Steam Workshop. That upload grants:
+- **Steam Workshop:** mod releases are uploaded to the Steam Workshop. That upload grants:
   - The Indie Stone a permanent, irrevocable, sub-licensable, royalty-free licence to use, change, copy and
     distribute the mod, and build on it, in connection with Project Zomboid
     ([Modding Policy](https://projectzomboid.com/blog/modding-policy/)),
-  - Valve a licence under the Steam Subscriber Agreement.
+  - Valve a license under the Steam Subscriber Agreement.
 
   By contributing to a mod, you agree that your contribution is uploaded with it on those terms.
-- **Ported game code:** some files hold code ported from the game's own code: `Text.lua` in chat-bubble-fix,
-  `Targets.lua` in player-target-selection, and `Callout.lua` and `VanillaChat.lua` in fungal-rp-chat.
+- **Ported game code:** some files hold code ported from the game's own code (e.g. `Text.lua` in chat-bubble-fix,
+  `Targets.lua` in player-target-selection).
   - Those files aren't GPL; they stay The Indie Stone's, as their headers say.
   - New ported code goes in one of those files or a new file headed the same way, never in a GPL file.
   - Port only what the change needs.
@@ -41,7 +34,7 @@ Bug reports, fixes and translations are welcome.
 
 ## Sign off your commits (DCO)
 
-Every commit needs a `Signed-off-by:` line. With it you certify the
+Every commit needs a `Signed-off-by:` line. With it, you certify the
 [Developer Certificate of Origin 1.1](https://developercertificate.org/): that you wrote the change, or otherwise have
 the right to submit it under the repo's license. For a mod, it also confirms the Workshop terms above.
 
@@ -64,8 +57,7 @@ A pull request is merged only when every commit is signed off.
   - It gets credited on the Workshop page.
 - **Game code:** no game code beyond the function your change needs. Never commit decompiled classes or the bytecode
   dump.
-- **Modding Policy:** content must follow The Indie Stone's Modding Policy. That means no cheats, exploits or griefing
-  tools, nothing offensive or harassing, and no hidden content.
+- **Modding Policy:** content must follow The Indie Stone's Modding Policy.
 
 ## AI-generated contributions
 
@@ -85,8 +77,8 @@ AI-generated code, tests and docs are allowed, and they must be disclosed.
   [`scripts\Dump-PzBytecode.ps1`](https://github.com/Fungusfriend/pz-tools/blob/main/scripts/Dump-PzBytecode.ps1).
   They change between builds.
 - **Style:** keep lines under 120 characters, and follow the style of the file you're changing.
-- **Offline tests:** in repos with a `tests` folder, run `.\tests\run-tests.ps1` (the mods' need LuaJIT, pz-tools'
-  only PowerShell and git), and add tests for new logic.
+- **Offline tests:** in repos with a `tests` folder, run `.\tests\run-tests.ps1` (the mods' tests need LuaJIT,
+  pz-tools' tests only need PowerShell and git), and add tests for new logic.
 - **In-game tests:** add or update the cases in the mod's `TESTING.md`. Say in the pull request which cases you ran, and
   where: single player, hosted, or a dedicated server. pz-tools'
   [`docs/MP-TEST-SETUP.md`](https://github.com/Fungusfriend/pz-tools/blob/main/docs/MP-TEST-SETUP.md) and
