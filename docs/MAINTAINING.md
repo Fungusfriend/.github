@@ -47,5 +47,6 @@ Claude Code loads this file through the `CLAUDE.md` in the folder that holds my 
 - Shared files: GitHub uses this repo's `CONTRIBUTING.md`, `SUPPORT.md`, issue forms (`.github/ISSUE_TEMPLATE/`)
   and pull request template (`.github/pull_request_template.md`) for every repo that has none of its own, so repos
   keep no copy or stub of them. A repo that needs different issue forms gets its own `.github/ISSUE_TEMPLATE/`
-  folder, which replaces all of the shared ones. A new Project Zomboid repo gets a README Contributing section linking the guide, like the existing repos, and
-  the `project-zomboid` topic, which the guide's link to my repos searches for.
+  folder, which replaces all of the shared ones. A new Project Zomboid repo gets a README Contributing section
+  linking the guide, like the existing repos, and the `project-zomboid` topic, which the guide's link to my repos
+  searches for.
