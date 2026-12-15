@@ -45,8 +45,10 @@ Claude Code loads this file through the `CLAUDE.md` in the folder that holds my 
   `gh api -X POST repos/Fungusfriend/<repo>/rulesets --input docs/default-branch-ruleset.json` (run in this repo), or
   import [that file](default-branch-ruleset.json) in Settings, Rules, Rulesets.
 - Shared files: GitHub uses this repo's `CONTRIBUTING.md`, `SUPPORT.md`, issue forms (`.github/ISSUE_TEMPLATE/`)
-  and pull request template (`.github/pull_request_template.md`) for every repo that has none of its own, so repos
-  keep no copy or stub of them. A repo that needs different issue forms gets its own `.github/ISSUE_TEMPLATE/`
-  folder, which replaces all of the shared ones. A new Project Zomboid repo gets a README Contributing section
-  linking the guide, like the existing repos, and the `project-zomboid` topic, which the guide's link to my repos
-  searches for.
+  and pull request templates for every repo that has none of its own, so repos keep no copy or stub of them. Only
+  `.github/pull_request_template.md` fills in a new pull request by itself; a template in
+  `.github/PULL_REQUEST_TEMPLATE/`, such as `pz_mod_pull_request_template.md`, is used only when the new pull
+  request's address has `template=<file name>` (tested December 15, 2026, also for templates from this repo). A repo
+  that needs different issue forms gets its own `.github/ISSUE_TEMPLATE/` folder, which replaces all of the shared
+  ones. A new Project Zomboid repo gets a README Contributing section linking the guide, like the existing repos, and
+  the `project-zomboid` topic, which the guide's link to my repos searches for.
