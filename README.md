@@ -1,14 +1,28 @@
 # Fungusfriend/.github
 
-Default community health files for Fungusfriend's GitHub repos.
+Default community health files for Fungusfriend's GitHub repos, and the rules for maintaining them.
+
+GitHub uses these files for every Fungusfriend repo that has none of its own:
 
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): the contributing guide for
-  [pz-tools](https://github.com/Fungusfriend/pz-tools) and the Project Zomboid mods. GitHub uses it for every
-  Fungusfriend repo that has no `CONTRIBUTING.md` of its own, and links it when someone opens an issue or pull request
-  there.
+  [pz-tools](https://github.com/Fungusfriend/pz-tools) and the Project Zomboid mods. Shown in a repo's Contributing
+  tab, and linked when someone opens an issue or pull request.
+- [`SUPPORT.md`](SUPPORT.md): how to get help, which is to open an issue in the mod's repo. Linked when someone opens
+  an issue.
+- [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE): the Bug report and Feature request forms offered when someone
+  opens an issue. A repo with its own `.github/ISSUE_TEMPLATE/` folder uses only its own.
+- [`.github/pull_request_template.md`](.github/pull_request_template.md): the description a new pull request starts
+  with: summary, testing, a checklist, and the AI disclosure.
 
 GitHub doesn't copy these files into the other repos, so they aren't in those repos' clones or downloads. Each repo's
-README links the guide.
+README links the contributing guide.
+
+For maintaining the repos, not used by GitHub:
+
+- [`docs/MAINTAINING.md`](docs/MAINTAINING.md): my rules for recording decisions, signing off commits, and setting up
+  a new repo.
+- [`docs/default-branch-ruleset.json`](docs/default-branch-ruleset.json): the ruleset every repo's default branch
+  gets.
 
 Decisions about this repo are recorded in pz-tools'
 [`DECISIONS.md`](https://github.com/Fungusfriend/pz-tools/blob/main/DECISIONS.md).

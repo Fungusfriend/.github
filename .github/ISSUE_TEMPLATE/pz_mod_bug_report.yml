@@ -1,0 +1,78 @@
+name: Bug report
+description: Something in a mod, or in pz-tools, doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. One bug per issue, please, and check the open issues first: if it's already there, add
+        what you know to that one.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: Shown in the game's Mods screen, e.g. `1.2.0`. For pz-tools, the date you last pulled it.
+    validations:
+      required: true
+  - type: input
+    id: game-build
+    attributes:
+      label: Game build
+      description: Shown on the game's main menu, e.g. `42.23.0`.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where it happens
+      description: Pick every one where you've seen it.
+      multiple: true
+      options:
+        - Single player
+        - Multiplayer, hosted from the game
+        - Multiplayer, dedicated server
+        - Not in the game (a pz-tools script)
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods running
+      description: >-
+        Their names or Workshop ids, or "None". A bug that only happens with another mod is still worth reporting.
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start a new single player game.
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Errors from console.txt
+      description: >-
+        `console.txt` is in your Zomboid folder (`%USERPROFILE%\Zomboid` on Windows, `~/Zomboid` on Linux and
+        macOS); a dedicated server writes `server-console.txt` there. Paste the lines around the error, or drag the
+        file in.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, a save, or anything that might help.
