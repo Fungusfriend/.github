@@ -41,7 +41,7 @@ body:
       description: >-
         Their names or Workshop ids, or "None". A bug that only happens with another mod is still worth reporting.
     validations:
-      required: true
+      required: false
   - type: textarea
     id: steps
     attributes:
