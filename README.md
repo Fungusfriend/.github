@@ -11,8 +11,9 @@ GitHub uses these files for every Fungusfriend repo that has none of its own:
   an issue.
 - [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE): the Bug report and Feature request forms offered when someone
   opens an issue. A repo with its own `.github/ISSUE_TEMPLATE/` folder uses only its own.
-- [`.github/pull_request_template.md`](.github/pull_request_template.md): the description a new pull request starts
-  with: summary, testing, a checklist, and the AI disclosure.
+- [`.github/PULL_REQUEST_TEMPLATE/`](.github/PULL_REQUEST_TEMPLATE): pull request templates, each with a summary,
+  testing, a checklist, and the AI disclosure. `pull_request_template.md` is the generic one;
+  `pz_mod_pull_request_template.md` adds the mods' offline and in-game tests and `workshop.txt`.
 
 GitHub doesn't copy these files into the other repos, so they aren't in those repos' clones or downloads. Each repo's
 README links the contributing guide.
