@@ -95,5 +95,10 @@ AI-generated code, tests, and docs are allowed, and they must be disclosed.
 
 - **Scope:** one change per pull request.
 - **Description:** what it changes, why, how you tested it, and the AI disclosure if it applies.
+- **Template:** a new pull request starts with a generic template. For a mod, open it with the mod template instead,
+  from this address with the mod's repo, your GitHub username, and your branch filled in:
+  `https://github.com/Fungusfriend/<repo>/compare/main...<username>:<branch>?quick_pull=1&template=pz_mod_pull_request_template.md`.
+  Already on the new pull request page? Add `&template=pz_mod_pull_request_template.md` to the end of its address
+  (`?template=...` if the address has no `?`) and reload.
 - **Merging:** I (Fungusfriend) review and merge.
 - **Workshop:** an update goes to the Workshop only after its in-game tests pass.
