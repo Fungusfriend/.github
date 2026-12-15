@@ -48,7 +48,7 @@ Claude Code loads this file through the `CLAUDE.md` in the folder that holds my 
   and pull request templates for every repo that has none of its own, so repos keep no copy or stub of them. Only
   `.github/pull_request_template.md` fills in a new pull request by itself; a template in
   `.github/PULL_REQUEST_TEMPLATE/`, such as `pz_mod_pull_request_template.md`, is used only when the new pull
-  request's address has `template=<file name>` (tested December 15, 2026, also for templates from this repo). A repo that needs different issue forms gets its own `.github/ISSUE_TEMPLATE/`
-  folder, which replaces all of the shared ones. A new Project Zomboid repo gets a README Contributing section
-  linking the guide, like the existing repos, and the `project-zomboid` topic, which the guide's link to my repos
-  searches for.
+  request's address has `template=<file name>` (tested December 15, 2026, also for templates from this repo). A repo
+  that needs different issue forms gets its own `.github/ISSUE_TEMPLATE/` folder, which replaces all of the shared
+  ones. A new Project Zomboid repo gets a README Contributing section linking the guide, like the existing repos, and
+  the `project-zomboid` topic, which the guide's link to my repos searches for.
